@@ -1,0 +1,139 @@
+{
+  "site": {
+    "title": "WO IST PUSCHEL?",
+    "level": "A2",
+    "headline": "DREI SPIELE. EIN ZIEL.",
+    "subtitle": "Präpositionen sehen, verstehen und sicher benutzen.",
+    "sound": "music_and_sfx_only",
+    "speech_audio": false,
+    "gameCount": 3
+  },
+  "home": {
+    "controls": ["? ANLEITUNG", "TON", "FULLSCREEN"],
+    "resetLabel": "NEU STARTEN",
+    "learningPills": ["A2", "WO? + DATIV", "WOHIN? + AKKUSATIV"],
+    "games": [
+      {
+        "id": "memory",
+        "title": "PUSCHEL-MEMORY",
+        "amount": "9 PAARE",
+        "description": "Finde Bild und Übersetzung.",
+        "playLabel": "SPIELEN"
+      },
+      {
+        "id": "fishing",
+        "title": "VERBEN-ANGELN",
+        "amount": "10 FISCHE",
+        "description": "Wähle das passende Verb.",
+        "playLabel": "SPIELEN"
+      },
+      {
+        "id": "rally",
+        "title": "KASUS-RALLYE",
+        "amount": "10 RUNDEN",
+        "description": "Dativ oder Akkusativ?",
+        "playLabel": "SPIELEN"
+      }
+    ]
+  },
+  "memory": {
+    "instruction": "Finde Bild und Übersetzung!",
+    "grid": {"columns": 6, "rows": 3, "cards": 18, "pairs": 9},
+    "counters": {"found": "GEFUNDEN", "moves": "ZÜGE"},
+    "mismatchDelayMs": 900,
+    "successMessage": "Alle Paare gefunden!",
+    "reward": "MEMORY-MEISTER",
+    "pairs": [
+      {"id": 1, "image": "images/memory_cards/01_am-vorhang.jpg", "text": "am Vorhang"},
+      {"id": 2, "image": "images/memory_cards/02_unter-dem-bett.jpg", "text": "unter dem Bett"},
+      {"id": 3, "image": "images/memory_cards/03_auf-dem-sofa.jpg", "text": "auf dem Sofa"},
+      {"id": 4, "image": "images/memory_cards/04_hinter-der-tuer.jpg", "text": "hinter der Tür"},
+      {"id": 5, "image": "images/memory_cards/05_vor-dem-kuehlschrank.jpg", "text": "vor dem Kühlschrank"},
+      {"id": 6, "image": "images/memory_cards/06_neben-dem-kamin.jpg", "text": "neben dem Kamin"},
+      {"id": 7, "image": "images/memory_cards/07_in-der-kiste.jpg", "text": "in der Kiste"},
+      {"id": 8, "image": "images/memory_cards/08_zwischen-den-kissen.jpg", "text": "zwischen den Kissen"},
+      {"id": 9, "image": "images/memory_cards/09_auf-dem-regal.jpg", "text": "auf dem Regal"}
+    ]
+  },
+  "fishing": {
+    "title": "VERBEN-ANGELN",
+    "catchButton": "FANGEN!",
+    "keyboardCatch": "Space",
+    "counter": "GEFANGEN",
+    "total": 10,
+    "stepper": ["1 FANGEN", "2 AUFGABE", "3 EIMER"],
+    "catchMechanic": {
+      "fishMovement": "horizontal_left_right_calm_varied_speed",
+      "hookHorizontalPosition": "fixed_center",
+      "hookMovementAfterCatch": "vertical_down_then_up_only",
+      "missPenalty": false,
+      "missFeedback": "splash"
+    },
+    "bucket": {
+      "opaque": true,
+      "waterVisibleOnlyFromTop": true,
+      "fishVisibleThroughWalls": false
+    },
+    "hintsAfterMistakes": 2,
+    "hints": [
+      "Wo? → liegt / steht / sitzt / hing",
+      "Wohin? → legt / stellt / setzt sich / hängte"
+    ],
+    "reward": "VERBEN-ANGLER",
+    "tasks": [
+      {"id": 1, "sentence": "Das Buch ___ auf dem Tisch.", "choices": ["liegt", "legt"], "correct": "liegt"},
+      {"id": 2, "sentence": "Puschel ___ das Buch auf den Tisch.", "choices": ["liegt", "legt"], "correct": "legt"},
+      {"id": 3, "sentence": "Der Ball ___ unter dem Sofa.", "choices": ["liegt", "legt"], "correct": "liegt"},
+      {"id": 4, "sentence": "Puschel ___ den Ball in die Kiste.", "choices": ["liegt", "legt"], "correct": "legt"},
+      {"id": 5, "sentence": "Der Stuhl ___ neben dem Sofa.", "choices": ["steht", "stellt"], "correct": "steht"},
+      {"id": 6, "sentence": "Puschel ___ den Stuhl neben das Sofa.", "choices": ["steht", "stellt"], "correct": "stellt"},
+      {"id": 7, "sentence": "Puschel ___ auf dem Sessel.", "choices": ["sitzt", "setzt sich"], "correct": "sitzt"},
+      {"id": 8, "sentence": "Puschel ___ auf den Sessel.", "choices": ["sitzt", "setzt sich"], "correct": "setzt sich"},
+      {"id": 9, "sentence": "Gestern ___ das Bild an der Wand.", "choices": ["hing", "hängte"], "correct": "hing"},
+      {"id": 10, "sentence": "Gestern ___ Puschel das Bild an die Wand.", "choices": ["hing", "hängte"], "correct": "hängte"}
+    ]
+  },
+  "rally": {
+    "title": "KASUS-RALLYE",
+    "counter": "STRECKE",
+    "total": 10,
+    "wrongLabel": "UMWEG",
+    "controls": ["ArrowLeft", "ArrowRight", "touch_left", "touch_right"],
+    "timing": {
+      "approachSpeed": "slow",
+      "answerTimer": false,
+      "stopBeforeDecisionWhenNoLaneChosen": true,
+      "laneCanChangeUntilDecisionLine": true,
+      "accelerateAfterChoice": true
+    },
+    "wrongAnswer": {
+      "resetProgress": false,
+      "showFullCorrectSentence": true,
+      "repeatSameTask": true
+    },
+    "reward": "KASUS-CHAMPION",
+    "tasks": [
+      {"id": 1, "sentence": "Der Ball liegt unter ___ Sofa.", "nounLabel": "das Sofa", "left": "dem", "right": "das", "correct": "dem", "fullCorrect": "Der Ball liegt unter dem Sofa."},
+      {"id": 2, "sentence": "Puschel hängt das Bild an ___ Wand.", "nounLabel": "die Wand", "left": "der", "right": "die", "correct": "die", "fullCorrect": "Puschel hängt das Bild an die Wand."},
+      {"id": 3, "sentence": "Puschel legt den Schlüssel zwischen ___ Kissen.", "nounLabel": "die Kissen", "left": "die", "right": "den", "correct": "die", "fullCorrect": "Puschel legt den Schlüssel zwischen die Kissen."},
+      {"id": 4, "sentence": "Der Stuhl steht neben ___ Tisch.", "nounLabel": "der Tisch", "left": "den", "right": "dem", "correct": "dem", "fullCorrect": "Der Stuhl steht neben dem Tisch."},
+      {"id": 5, "sentence": "Puschel setzt sich in ___ Kiste.", "nounLabel": "die Kiste", "left": "die", "right": "der", "correct": "die", "fullCorrect": "Puschel setzt sich in die Kiste."},
+      {"id": 6, "sentence": "Das Bild hängt an ___ Wand.", "nounLabel": "die Wand", "left": "der", "right": "die", "correct": "der", "fullCorrect": "Das Bild hängt an der Wand."},
+      {"id": 7, "sentence": "Puschel stellt den Stuhl neben ___ Tisch.", "nounLabel": "der Tisch", "left": "dem", "right": "den", "correct": "den", "fullCorrect": "Puschel stellt den Stuhl neben den Tisch."},
+      {"id": 8, "sentence": "Der Schlüssel liegt zwischen ___ Kissen.", "nounLabel": "die Kissen", "left": "die", "right": "den", "correct": "den", "fullCorrect": "Der Schlüssel liegt zwischen den Kissen."},
+      {"id": 9, "sentence": "Puschel sitzt in ___ Kiste.", "nounLabel": "die Kiste", "left": "der", "right": "die", "correct": "der", "fullCorrect": "Puschel sitzt in der Kiste."},
+      {"id": 10, "sentence": "Puschel legt den Ball unter ___ Sofa.", "nounLabel": "das Sofa", "left": "dem", "right": "das", "correct": "das", "fullCorrect": "Puschel legt den Ball unter das Sofa."}
+    ]
+  },
+  "final": {
+    "progress": "3 / 3 SPIELE",
+    "headline": "ALLE SPIELE GESCHAFFT!",
+    "subtitle": "Du bist ein Präpositionen-Profi!",
+    "rewards": [
+      {"title": "MEMORY-MEISTER", "amount": "9 PAARE"},
+      {"title": "VERBEN-ANGLER", "amount": "10 FISCHE"},
+      {"title": "KASUS-CHAMPION", "amount": "10 RUNDEN"}
+    ],
+    "buttons": ["NOCH EINMAL", "ZUR STARTSEITE"]
+  }
+}
